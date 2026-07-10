@@ -36,7 +36,7 @@ the CSV and normalizes it into **3 related tables** — `players`, `matches`, an
 
 1. Create a database and connect to it (in your shell):
    ```bash
-   createdb worldcup
+   CREATE DATABASE worldcup
    psql -h localhost -U postgres -d worldcup
    ```
 2. Inside `psql`, move into the `docs/` folder (it holds both the CSV and the

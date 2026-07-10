@@ -130,4 +130,4 @@ SELECT
   (SELECT COUNT(*) FROM matches)      AS matches,
   (SELECT COUNT(*) FROM performances) AS performances;
 
-DROP TABLE raw_staging;
+-- DROP TABLE raw_staging;
